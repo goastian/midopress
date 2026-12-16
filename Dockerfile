@@ -7,7 +7,7 @@ RUN npm ci
 COPY web/ ./
 RUN npm run build
 
-FROM golang:1.27.4-trixie AS build
+FROM golang:1.27.5-trixie AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
